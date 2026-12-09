@@ -28,9 +28,9 @@ Official inference implementation
 
 ## 1. Introduction
 
-**TipDex-VTLA** is a vision–tactile–language–action framework for dexterous manipulation under changing illumination. It estimates visual reliability and checks tactile predictions against incoming measurements to regulate action refinement during execution.
+**TipDex-VTLA** is a **vision–tactile–language–action (VTLA)** framework that uses touch to guide action refinement for dexterous manipulation under changing illumination. During execution, it estimates visual reliability and compares tactile predictions with incoming measurements to determine when to refine actions.
 
-This repository provides the official inference example, including model loading, slow–fast inference, **VASE**, **TACE**, and a live reliability dashboard. The **TipDex-VTLA** model package and the paired **TipDex-Data** demonstration dataset are available on Hugging Face.
+This repository provides the official inference implementation, including model loading, slow–fast execution, the **VASE** and **TACE** modules, and a live reliability dashboard. The **TipDex-VTLA** model package and paired **TipDex-Data** demonstration dataset are available on Hugging Face, with download and local inference instructions below.
 
 <p align="center">
   <img src="figures/real-world-highlights.gif" width="800" alt="Real-world demonstrations of egg transfer, grape pinching, tissue extraction, and mung bean pouring.">
